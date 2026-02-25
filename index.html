@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vladyslav Bodnar — Junior SMM & Video Editor</title>
+  <meta name="description" content="Junior SMM & Video Editor in Kraków. Short-form editing, repurposing workflows, and growth-focused execution." />
+  <meta property="og:title" content="Vladyslav Bodnar — Portfolio" />
+  <meta property="og:description" content="Short-form editing • repurposing • growth workflows. Based in Kraków." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{
+      --bg:#ffffff; --ink:#0b1220; --muted:#475569; --line:#e2e8f0;
+      --card:#ffffff; --soft:#f8fafc; --accent:#6d28d9;
+      --shadow: 0 18px 50px rgba(2,6,23,.08);
+      --radius: 22px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Inter, Arial, sans-serif;
+      background:var(--bg); color:var(--ink);
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:980px; margin:0 auto; padding:22px 18px 60px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      background:rgba(255,255,255,.82); backdrop-filter: blur(10px);
+      border-bottom:1px solid rgba(226,232,240,.6);
+    }
+    .topbarInner{max-width:980px; margin:0 auto; padding:14px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px}
+    .brand{display:flex; align-items:center; gap:12px}
+    .mono{
+      width:40px; height:40px; border-radius:14px;
+      border:1px solid var(--line); background:var(--soft);
+      display:grid; place-items:center; font-weight:900; letter-spacing:.5px;
+    }
+    .brandText{line-height:1.1}
+    .brandText b{display:block; font-size:14px}
+    .brandText span{display:block; font-size:12px; color:var(--muted)}
+    .nav{display:none; gap:18px; font-size:13px; font-weight:700; color:#334155}
+    .nav a:hover{color:#0f172a}
+    .actions{display:flex; gap:10px}
+    .btn{
+      border-radius:14px; padding:10px 14px; font-size:13px; font-weight:800;
+      border:1px solid var(--line); background:#fff;
+    }
+    .btn:hover{background:var(--soft)}
+    .btnPrimary{
+      background:#0f172a; color:#fff; border-color:#0f172a;
+    }
+    .btnPrimary:hover{background:#111c33}
+    .hero{
+      margin-top:18px; border:1px solid var(--line); border-radius:28px;
+      box-shadow: var(--shadow); overflow:hidden; background:#fff;
+    }
+    .heroInner{padding:28px}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      border:1px solid var(--line); background:var(--soft);
+      padding:8px 12px; border-radius:999px;
+      font-size:12px; font-weight:800; color:#334155;
+    }
+    .dot{width:8px; height:8px; border-radius:999px; background:#22c55e}
+    h1{margin:14px 0 8px; font-size:40px; letter-spacing:-.02em}
+    .sub{margin:0; font-size:16px; color:#334155; line-height:1.6; max-width:64ch}
+    .heroGrid{display:grid; grid-template-columns: 1fr; gap:18px; margin-top:22px}
+    .side{
+      border:1px solid var(--line); background:var(--soft);
+      border-radius:24px; padding:16px;
+    }
+    .sideCard{
+      border:1px solid var(--line); background:#fff;
+      border-radius:18px; padding:16px;
+    }
+    .kicker{font-size:11px; letter-spacing:.18em; font-weight:900; color:#64748b}
+    .list{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:10px}
+    .li{display:flex; gap:10px; align-items:flex-start; font-size:13px; color:#334155; line-height:1.45}
+    .li i{width:8px; height:8px; border-radius:999px; background:var(--accent); margin-top:6px; flex:0 0 auto}
+    .note{margin-top:14px; border:1px solid var(--line); background:var(--soft); border-radius:16px; padding:12px; font-size:12px; color:#64748b}
+    .section{margin-top:18px; border:1px solid var(--line); border-radius:24px; box-shadow: var(--shadow); background:#fff}
+    .sectionInner{padding:22px}
+    .sectionHead{display:flex; align-items:flex-end; justify-content:space-between; gap:14px}
+    .sectionHead h2{margin:0; font-size:18px; letter-spacing:-.01em}
+    .sectionHead p{margin:6px 0 0; font-size:13px; color:#64748b; max-width:72ch}
+    .grid{display:grid; gap:12px; grid-template-columns: 1fr; margin-top:14px}
+    .card{
+      border:1px solid var(--line); border-radius:22px; padding:16px;
+      box-shadow: 0 10px 30px rgba(2,6,23,.06);
+      transition: transform .16s ease;
+      background:#fff;
+    }
+    .card:hover{transform: translateY(-2px)}
+    .cardTop{display:flex; justify-content:space-between; gap:10px}
+    .card h3{margin:0; font-size:14px}
+    .outcome{margin:6px 0 0; font-size:13px; color:#64748b; line-height:1.45}
+    .tagRow{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+    .tag{font-size:11px; font-weight:800; color:#334155; background:#fff; border:1px solid var(--line); padding:6px 10px; border-radius:999px}
+    .bullets{margin:10px 0 0; padding-left:16px; color:#334155; font-size:13px}
+    .bullets li{margin:6px 0}
+    .workflow{display:grid; gap:12px; grid-template-columns:1fr; margin-top:14px}
+    .mini{
+      border:1px solid var(--line); border-radius:22px; padding:14px; background:#fff;
+    }
+    .mini b{display:block; font-size:13px}
+    .mini span{display:block; margin-top:6px; font-size:13px; color:#64748b; line-height:1.45}
+    .contactRow{display:flex; flex-direction:column; gap:12px; margin-top:12px}
+    .small{font-size:12px; color:#64748b}
+    footer{margin-top:18px; text-align:center; font-size:12px; color:#94a3b8}
+    @media (min-width: 740px){
+      .nav{display:flex}
+      .heroInner{padding:36px}
+      h1{font-size:52px}
+      .heroGrid{grid-template-columns: 1fr 340px; align-items:start}
+      .grid{grid-template-columns: 1fr 1fr}
+      .workflow{grid-template-columns: 1fr 1fr 1fr}
+      .contactRow{flex-direction:row; align-items:center; justify-content:space-between}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbarInner">
+      <a class="brand" href="#top">
+        <div class="mono">VB</div>
+        <div class="brandText">
+          <b>Vladyslav Bodnar</b>
+          <span>Junior SMM & Video Editor</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/vladyslavbodnar" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="btn btnPrimary" href="mailto:contact.vladyslav.bodnar@gmail.com?subject=Junior%20SMM%20%26%20Video%20Editor%20Role">Email me</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="heroInner">
+        <div class="pill"><span class="dot"></span>Available for Full-Time Role in Kraków</div>
+        <h1>Junior SMM &amp; Video Editor</h1>
+        <p class="sub">
+          Short-form editing, content repurposing, and workflow-driven social media execution across TikTok, Reels, X, and YouTube.
+        </p>
+
+        <div class="heroGrid">
+          <div>
+            <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn" href="#work">View selected work</a>
+              <a class="btn btnPrimary" href="mailto:contact.vladyslav.bodnar@gmail.com?subject=Junior%20SMM%20%26%20Video%20Editor%20Role">Email me</a>
+            </div>
+            <div style="margin-top:14px; font-size:13px; color:var(--muted)">
+              Vladyslav Bodnar • Kraków, Poland
+            </div>
+          </div>
+
+          <aside class="side">
+            <div class="sideCard">
+              <div class="kicker">WHAT YOU GET</div>
+              <ul class="list">
+                <li class="li"><i></i><span>End-to-end content pipeline (research → script → edit → publish → iterate)</span></li>
+                <li class="li"><i></i><span>Retention-first editing (hooks, pacing, clarity)</span></li>
+                <li class="li"><i></i><span>Repurposing systems to scale output without losing quality</span></li>
+              </ul>
+              <div class="note">Template-ready site: add links, videos, and metrics later — no redesign.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="sectionInner">
+        <div class="sectionHead">
+          <div>
+            <div class="kicker">PORTFOLIO</div>
+            <h2>Selected Work (templates — add real projects later)</h2>
+            <p>These slots match what hiring managers expect: hook testing, client-style output, repurposing systems, and iteration from metrics.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <!-- PROJECT CARD TEMPLATE: copy/paste this block to add projects -->
+          <article class="card">
+            <div class="cardTop">
+              <div>
+                <h3>Hook Lab — 3 Variations, Same Topic</h3>
+                <p class="outcome">Template slot (add your 3 reels + notes later).</p>
+              </div>
+              <div class="tag">View</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">DaVinci Resolve</span><span class="tag">Canva</span>
+            </div>
+            <ul class="bullets">
+              <li>Goal: test 2-second hooks for retention.</li>
+              <li>Deliverables: 3 edits + 1 short hypothesis note.</li>
+              <li><b>Link:</b> <em>add later</em></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="cardTop">
+              <div>
+                <h3>Local Business Reels Pack (5 videos)</h3>
+                <p class="outcome">Template slot (add 5 reels + mini content plan later).</p>
+              </div>
+              <div class="tag">View</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">DaVinci Resolve</span><span class="tag">Canva</span>
+            </div>
+            <ul class="bullets">
+              <li>Goal: show client-style execution and consistency.</li>
+              <li>Deliverables: 5 reels + simple content plan screenshot.</li>
+              <li><b>Link:</b> <em>add later</em></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="cardTop">
+              <div>
+                <h3>Repurposing System — Long → 6 Shorts</h3>
+                <p class="outcome">Template slot (add outputs + workflow diagram later).</p>
+              </div>
+              <div class="tag">View</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">DaVinci Resolve</span><span class="tag">Canva</span><span class="tag">Sheets</span>
+            </div>
+            <ul class="bullets">
+              <li>Goal: turn one long asset into multiple platform-ready pieces.</li>
+              <li>Deliverables: 6 shorts + covers + workflow steps.</li>
+              <li><b>Link:</b> <em>add later</em></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="cardTop">
+              <div>
+                <h3>Optimization Case Study — Iteration From Metrics</h3>
+                <p class="outcome">Template slot (add screenshots + v1/v2 later).</p>
+              </div>
+              <div class="tag">View</div>
+            </div>
+            <div class="tagRow">
+              <span class="tag">Google Sheets</span><span class="tag">DaVinci Resolve</span>
+            </div>
+            <ul class="bullets">
+              <li>Goal: show growth thinking, not only editing.</li>
+              <li>Deliverables: v1 vs v2 + insights + expected impact.</li>
+              <li><b>Link:</b> <em>add later</em></li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="note" style="margin-top:14px">
+          Updating later is easy: copy one <b>&lt;article class="card"&gt;</b> block, paste it, edit title/bullets/tools/link.
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="sectionInner">
+        <div class="kicker">WORKFLOW</div>
+        <h2 style="margin:6px 0 0; font-size:18px">Process (how I work)</h2>
+        <div class="workflow">
+          <div class="mini"><b>1) Research</b><span>Topic + angle + hook ideas. Define one clear outcome.</span></div>
+          <div class="mini"><b>2) Produce</b><span>Script → edit → captions → export packages for platforms.</span></div>
+          <div class="mini"><b>3) Improve</b><span>Review metrics, identify drop-off, iterate fast.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="sectionInner">
+        <div class="kicker">ABOUT</div>
+        <h2 style="margin:6px 0 0; font-size:18px">About + tools</h2>
+        <p class="sub" style="max-width:none; margin-top:10px">
+          I manage the full social content pipeline: research → scripting → editing → publishing → iteration.
+          My background in Computer Engineering helps me think in systems, optimize workflows, and stay analytical.
+        </p>
+
+        <div class="tagRow" style="margin-top:14px">
+          <span class="tag">DaVinci Resolve</span>
+          <span class="tag">Photoshop</span>
+          <span class="tag">Canva</span>
+          <span class="tag">Google Sheets</span>
+          <span class="tag">AI tools</span>
+        </div>
+
+        <div class="note" style="margin-top:14px">
+          Optional later: upload your CV PDF to the repo and add a “Download CV” button.
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="sectionInner">
+        <div class="kicker">CONTACT</div>
+        <h2 style="margin:6px 0 0; font-size:18px">Contact</h2>
+
+        <div class="contactRow">
+          <div>
+            <div style="font-weight:900; margin-top:10px">contact.vladyslav.bodnar@gmail.com</div>
+            <div class="small">Fastest response: LinkedIn or email.</div>
+          </div>
+          <div class="actions" style="justify-content:flex-end">
+            <a class="btn" href="https://www.linkedin.com/in/vladyslavbodnar" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn btnPrimary" href="mailto:contact.vladyslav.bodnar@gmail.com?subject=Junior%20SMM%20%26%20Video%20Editor%20Role">Email me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>© <span id="y"></span> Vladyslav Bodnar</footer>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
